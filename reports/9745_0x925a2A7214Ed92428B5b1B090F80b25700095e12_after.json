@@ -1,5 +1,608 @@
 {
   "chainId": 9745,
+  "reserves": {
+    "0x02FCC4989B4C9D435b7ceD3fE1Ba4CF77BBb5Dd8": {
+      "aToken": "0x0b9A412c94f07223752031f75a20DDe542D63d5C",
+      "aTokenName": "Aave Plasma PT_sUSDE_15JAN2026",
+      "aTokenSymbol": "aPlaPT_sUSDE_15JAN2026",
+      "aTokenUnderlyingBalance": "928604371646226519966",
+      "borrowCap": 1,
+      "borrowingEnabled": false,
+      "decimals": 18,
+      "id": 7,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10750,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 10,
+      "ltv": 5,
+      "oracle": "0x3eca1c7836eA09DB3dc85be7B5526Ce80E2609a1",
+      "oracleDecimals": 8,
+      "oracleDescription": "PT Capped sUSDe USDT/USD linear discount 15JAN2026",
+      "oracleLatestAnswer": "99914454",
+      "reserveFactor": 4500,
+      "supplyCap": 1,
+      "symbol": "PT-sUSDE-15JAN2026",
+      "underlying": "0x02FCC4989B4C9D435b7ceD3fE1Ba4CF77BBb5Dd8",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0xb2A5AD339d9687B5606b21B37F72f350e5BbC622",
+      "variableDebtTokenName": "Aave Plasma Variable Debt PT_sUSDE_15JAN2026",
+      "variableDebtTokenSymbol": "variableDebtPlaPT_sUSDE_15JAN2026",
+      "virtualBalance": "928604371646226519966"
+    },
+    "0x1B64B9025EEbb9A6239575dF9Ea4b9Ac46D4d193": {
+      "aToken": "0x5c43D6C075C7CF95fb188FB2977eeD3E3F2a92c2",
+      "aTokenName": "Aave Plasma XAUt0",
+      "aTokenSymbol": "aPlaXAUt0",
+      "aTokenUnderlyingBalance": "1442566267",
+      "borrowCap": 1,
+      "borrowingEnabled": false,
+      "decimals": 6,
+      "id": 3,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10750,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 7500,
+      "ltv": 0,
+      "oracle": "0x921371Fa4d4A30cD350D29762ccB8A5861724E29",
+      "oracleDecimals": 8,
+      "oracleDescription": "XAU / USD",
+      "oracleLatestAnswer": "456563400000",
+      "reserveFactor": 2000,
+      "supplyCap": 7000,
+      "symbol": "XAUt0",
+      "underlying": "0x1B64B9025EEbb9A6239575dF9Ea4b9Ac46D4d193",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0x20091c402C2933144Bd9a9B1B07dBEBf19c6d5A1",
+      "variableDebtTokenName": "Aave Plasma Variable Debt XAUt0",
+      "variableDebtTokenSymbol": "variableDebtPlaXAUt0",
+      "virtualBalance": "1442566267"
+    },
+    "0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2": {
+      "aToken": "0xC1A318493fF07a68fE438Cee60a7AD0d0DBa300E",
+      "aTokenName": "Aave Plasma sUSDe",
+      "aTokenSymbol": "aPlasUSDe",
+      "aTokenUnderlyingBalance": "246355673310807679783182762",
+      "borrowCap": 1,
+      "borrowingEnabled": false,
+      "decimals": 18,
+      "id": 2,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10850,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 10,
+      "ltv": 0,
+      "oracle": "0x40eE40D7332995CACA49Db46B94237Fa64647Bd4",
+      "oracleDecimals": 8,
+      "oracleDescription": "Capped sUSDe / USDe / USD",
+      "oracleLatestAnswer": "122445066",
+      "reserveFactor": 2000,
+      "supplyCap": 1575000000,
+      "symbol": "sUSDe",
+      "underlying": "0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0xc7A92af2ca7b75FC608A8F0C08640dE5b339BfC0",
+      "variableDebtTokenName": "Aave Plasma Variable Debt sUSDe",
+      "variableDebtTokenSymbol": "variableDebtPlasUSDe",
+      "virtualBalance": "246355673310807679783182762"
+    },
+    "0x54Dc267be2839303ff1e323584A16e86CeC4Aa44": {
+      "aToken": "0x9326fA5a71C93D5De313c91C3b80D74d0c3a0F5A",
+      "aTokenName": "Aave Plasma PT_USDe_9APR2026",
+      "aTokenSymbol": "aPlaPT_USDe_9APR2026",
+      "aTokenUnderlyingBalance": "1116413188196320377964270",
+      "borrowCap": 1,
+      "borrowingEnabled": false,
+      "decimals": 18,
+      "id": 13,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10750,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 10,
+      "ltv": 5,
+      "oracle": "0x37f3a8b02BAbe4dd71acb5f214F22C09AFf607f3",
+      "oracleDecimals": 8,
+      "oracleDescription": "PT Capped USDe USDT/USD linear discount 09APR2026",
+      "oracleLatestAnswer": "99803878",
+      "reserveFactor": 4500,
+      "supplyCap": 80000000,
+      "symbol": "PT-USDe-9APR2026",
+      "underlying": "0x54Dc267be2839303ff1e323584A16e86CeC4Aa44",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0xA746feD5635787e2d97da1979c714BfcDf60fa1A",
+      "variableDebtTokenName": "Aave Plasma Variable Debt PT_USDe_9APR2026",
+      "variableDebtTokenSymbol": "variableDebtPlaPT_USDe_9APR2026",
+      "virtualBalance": "1116413188196320377964270"
+    },
+    "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34": {
+      "aToken": "0x7519403E12111ff6b710877Fcd821D0c12CAF43A",
+      "aTokenName": "Aave Plasma USDe",
+      "aTokenSymbol": "aPlaUSDe",
+      "aTokenUnderlyingBalance": "306301690438822982921412869",
+      "borrowCap": 600000000,
+      "borrowingEnabled": true,
+      "decimals": 18,
+      "id": 1,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10850,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 7500,
+      "ltv": 0,
+      "oracle": "0xdBbB0b5DD13E7AC9C56624834ef193df87b022c3",
+      "oracleDecimals": 8,
+      "oracleDescription": "Capped USDT/USD",
+      "oracleLatestAnswer": "99914454",
+      "reserveFactor": 2500,
+      "supplyCap": 1750000000,
+      "symbol": "USDe",
+      "underlying": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0xEa650893085DAd858150915291645F57164A4257",
+      "variableDebtTokenName": "Aave Plasma Variable Debt USDe",
+      "variableDebtTokenSymbol": "variableDebtPlaUSDe",
+      "virtualBalance": "306301690438822982921412869"
+    },
+    "0x6100E367285b01F48D07953803A2d8dCA5D19873": {
+      "aToken": "0x5aA4bc74811D672DA5308019dA4779f673e60B47",
+      "aTokenName": "Aave Plasma WXPL",
+      "aTokenSymbol": "aPlaWXPL",
+      "aTokenUnderlyingBalance": "27978530847517486336161390",
+      "borrowCap": 1,
+      "borrowingEnabled": false,
+      "decimals": 18,
+      "id": 11,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 11000,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 10,
+      "ltv": 5,
+      "oracle": "0xF932477C37715aE6657Ab884414Bd9876FE3f750",
+      "oracleDecimals": 8,
+      "oracleDescription": "XPL / USD",
+      "oracleLatestAnswer": "8765231",
+      "reserveFactor": 1000,
+      "supplyCap": 28000000,
+      "symbol": "WXPL",
+      "underlying": "0x6100E367285b01F48D07953803A2d8dCA5D19873",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0x7ec35d7008682c33dBC6b214E01D919e8d441e48",
+      "variableDebtTokenName": "Aave Plasma Variable Debt WXPL",
+      "variableDebtTokenSymbol": "variableDebtPlaWXPL",
+      "virtualBalance": "27978530847517486336161390"
+    },
+    "0x93B544c330F60A2aa05ceD87aEEffB8D38FD8c9a": {
+      "aToken": "0xEa601A9FECF80bFC529F08A51bD8Cb0d72fc862A",
+      "aTokenName": "Aave Plasma PT_USDe_15JAN2026",
+      "aTokenSymbol": "aPlaPT_USDe_15JAN2026",
+      "aTokenUnderlyingBalance": "10496874981815571478079",
+      "borrowCap": 1,
+      "borrowingEnabled": false,
+      "decimals": 18,
+      "id": 6,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10750,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 10,
+      "ltv": 5,
+      "oracle": "0x30cb6ff8649Cc02cEa91971D4730EebeD5A8D2F1",
+      "oracleDecimals": 8,
+      "oracleDescription": "PT Capped USDe USDT/USD linear discount 15JAN2026",
+      "oracleLatestAnswer": "99914454",
+      "reserveFactor": 4500,
+      "supplyCap": 1,
+      "symbol": "PT-USDe-15JAN2026",
+      "underlying": "0x93B544c330F60A2aa05ceD87aEEffB8D38FD8c9a",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0xD73253B18124837465b0c1fCB1A947d0542a991B",
+      "variableDebtTokenName": "Aave Plasma Variable Debt PT_USDe_15JAN2026",
+      "variableDebtTokenSymbol": "variableDebtPlaPT_USDe_15JAN2026",
+      "virtualBalance": "10496874981815571478079"
+    },
+    "0x9895D81bB462A195b4922ED7De0e3ACD007c32CB": {
+      "aToken": "0xf1aB7f60128924d69f6d7dE25A20eF70bBd43d07",
+      "aTokenName": "Aave Plasma WETH",
+      "aTokenSymbol": "aPlaWETH",
+      "aTokenUnderlyingBalance": "452827395191410604265",
+      "borrowCap": 8000,
+      "borrowingEnabled": true,
+      "decimals": 18,
+      "id": 5,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10550,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 8300,
+      "ltv": 8050,
+      "oracle": "0x43A7dd2125266c5c4c26EB86cd61241132426Fe7",
+      "oracleDecimals": 8,
+      "oracleDescription": "ETH / USD",
+      "oracleLatestAnswer": "203226352960",
+      "reserveFactor": 1500,
+      "supplyCap": 8500,
+      "symbol": "WETH",
+      "underlying": "0x9895D81bB462A195b4922ED7De0e3ACD007c32CB",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0x638d7db63cd5c902bDd9A91cf195870551c3c7B3",
+      "variableDebtTokenName": "Aave Plasma Variable Debt WETH",
+      "variableDebtTokenSymbol": "variableDebtPlaWETH",
+      "virtualBalance": "452827395191410604265"
+    },
+    "0xA3D68b74bF0528fdD07263c60d6488749044914b": {
+      "aToken": "0xAf1a7a488c8348b41d5860C04162af7d3D38A996",
+      "aTokenName": "Aave Plasma weETH",
+      "aTokenSymbol": "aPlaweETH",
+      "aTokenUnderlyingBalance": "6472579454342339475069",
+      "borrowCap": 1,
+      "borrowingEnabled": false,
+      "decimals": 18,
+      "id": 4,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10700,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 10,
+      "ltv": 0,
+      "oracle": "0xA7786e3042435f88869e5a4e384B0AD6B009800b",
+      "oracleDecimals": 8,
+      "oracleDescription": "Capped weETH / eETH(ETH) / USD",
+      "oracleLatestAnswer": "221816840814",
+      "reserveFactor": 2000,
+      "supplyCap": 52000,
+      "symbol": "weETH",
+      "underlying": "0xA3D68b74bF0528fdD07263c60d6488749044914b",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0x34542B95Efdf2dFbD59978C2F620FBd7275E9323",
+      "variableDebtTokenName": "Aave Plasma Variable Debt weETH",
+      "variableDebtTokenSymbol": "variableDebtPlaweETH",
+      "virtualBalance": "6472579454342339475069"
+    },
+    "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb": {
+      "aToken": "0x5D72a9d9A9510Cd8cBdBA12aC62593A58930a948",
+      "aTokenName": "Aave Plasma USDT0",
+      "aTokenSymbol": "aPlaUSDT0",
+      "aTokenUnderlyingBalance": "288573914854924",
+      "borrowCap": 5000000000,
+      "borrowingEnabled": true,
+      "decimals": 6,
+      "id": 0,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10450,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 7800,
+      "ltv": 7500,
+      "oracle": "0xdBbB0b5DD13E7AC9C56624834ef193df87b022c3",
+      "oracleDecimals": 8,
+      "oracleDescription": "Capped USDT/USD",
+      "oracleLatestAnswer": "99914454",
+      "reserveFactor": 500,
+      "supplyCap": 6000000000,
+      "symbol": "USDT0",
+      "underlying": "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0xCBBC427b5658672768E11BFDa00879839DB4785F",
+      "variableDebtTokenName": "Aave Plasma Variable Debt USDT0",
+      "variableDebtTokenSymbol": "variableDebtPlaUSDT0",
+      "virtualBalance": "288573914854224"
+    },
+    "0xC4374775489CB9C56003BF2C9b12495fC64F0771": {
+      "aToken": "0xD4eE376C40EdC83832aAaFc18fC0272660F5e90b",
+      "aTokenName": "Aave Plasma syrupUSDT",
+      "aTokenSymbol": "aPlasyrupUSDT",
+      "aTokenUnderlyingBalance": "450000000000000",
+      "borrowCap": 1,
+      "borrowingEnabled": false,
+      "decimals": 6,
+      "id": 10,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10600,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 10,
+      "ltv": 0,
+      "oracle": "0x0A3F8218a98337Ef37dCAE4F8a8cfaB0711C64cF",
+      "oracleDecimals": 8,
+      "oracleDescription": "Capped syrupUSDT / USDT / USD",
+      "oracleLatestAnswer": "112046582",
+      "reserveFactor": 4500,
+      "supplyCap": 450000000,
+      "symbol": "syrupUSDT",
+      "underlying": "0xC4374775489CB9C56003BF2C9b12495fC64F0771",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0xDA5D1a9b7F515457638c01db13a18Bd3514fC4A6",
+      "variableDebtTokenName": "Aave Plasma Variable Debt syrupUSDT",
+      "variableDebtTokenSymbol": "variableDebtPlasyrupUSDT",
+      "virtualBalance": "450000000000000"
+    },
+    "0xab509448ad489e2E1341e25CC500f2596464Cc82": {
+      "aToken": "0x53349cBeD7A3F851f0722Bf3Fa8f1b93fA939BeF",
+      "aTokenName": "Aave Plasma PT_sUSDE_9APR2026",
+      "aTokenSymbol": "aPlaPT_sUSDE_9APR2026",
+      "aTokenUnderlyingBalance": "471763398721291261025601612",
+      "borrowCap": 1,
+      "borrowingEnabled": false,
+      "decimals": 18,
+      "id": 12,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10750,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 10,
+      "ltv": 5,
+      "oracle": "0x13f2EA8dfa948c5247826283079615Ee4d0A1AA5",
+      "oracleDecimals": 8,
+      "oracleDescription": "PT Capped sUSDe USDT/USD linear discount 09APR2026",
+      "oracleLatestAnswer": "99782826",
+      "reserveFactor": 4500,
+      "supplyCap": 1200000000,
+      "symbol": "PT-sUSDE-9APR2026",
+      "underlying": "0xab509448ad489e2E1341e25CC500f2596464Cc82",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0xA4408E7C8b5D4481a2D8aD7Aa89f3576a6A4a5D6",
+      "variableDebtTokenName": "Aave Plasma Variable Debt PT_sUSDE_9APR2026",
+      "variableDebtTokenSymbol": "variableDebtPlaPT_sUSDE_9APR2026",
+      "virtualBalance": "471763398721291261025601612"
+    },
+    "0xb77E872A68C62CfC0dFb02C067Ecc3DA23B4bbf3": {
+      "aToken": "0xAd571979b4245E163A7E2119EB4dFd94AfDaebC5",
+      "aTokenName": "Aave Plasma GHO",
+      "aTokenSymbol": "aPlaGHO",
+      "aTokenUnderlyingBalance": "15673685339853126036993788",
+      "borrowCap": 20000000,
+      "borrowingEnabled": true,
+      "decimals": 18,
+      "id": 14,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 0,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 0,
+      "ltv": 0,
+      "oracle": "0xb0e1c7830aA781362f79225559Aa068E6bDaF1d1",
+      "oracleDecimals": 8,
+      "oracleLatestAnswer": "100000000",
+      "reserveFactor": 500,
+      "supplyCap": 50000000,
+      "symbol": "GHO",
+      "underlying": "0xb77E872A68C62CfC0dFb02C067Ecc3DA23B4bbf3",
+      "usageAsCollateralEnabled": false,
+      "variableDebtToken": "0xB8A2C006202071171582C53B95942d645eD10891",
+      "variableDebtTokenName": "Aave Plasma Variable Debt GHO",
+      "variableDebtTokenSymbol": "variableDebtPlaGHO",
+      "virtualBalance": "15673685339853126036993788"
+    },
+    "0xe48D935e6C9e735463ccCf29a7F11e32bC09136E": {
+      "aToken": "0x140Bc58975DFba4D30fE65c4F6262a6c314683cf",
+      "aTokenName": "Aave Plasma wstETH",
+      "aTokenSymbol": "aPlawstETH",
+      "aTokenUnderlyingBalance": "44298032082716718",
+      "borrowCap": 5000,
+      "borrowingEnabled": true,
+      "decimals": 18,
+      "id": 8,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": true,
+      "isPaused": false,
+      "liquidationBonus": 10600,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 8100,
+      "ltv": 0,
+      "oracle": "0xd6ff49B650550ce2452e0fCCa101Ab7CE206d851",
+      "oracleDecimals": 8,
+      "oracleDescription": "Capped wstETH / stETH(ETH) / USD",
+      "oracleLatestAnswer": "250101566140",
+      "reserveFactor": 3500,
+      "supplyCap": 20000,
+      "symbol": "wstETH",
+      "underlying": "0xe48D935e6C9e735463ccCf29a7F11e32bC09136E",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0xE476310751953E3aC32bbe4fc6218748fe02c4d2",
+      "variableDebtTokenName": "Aave Plasma Variable Debt wstETH",
+      "variableDebtTokenSymbol": "variableDebtPlawstETH",
+      "virtualBalance": "44298032082716718"
+    },
+    "0xe561FE05C39075312Aa9Bc6af79DdaE981461359": {
+      "aToken": "0x41c7aCCC0fB97470bFB48014bad52E0d99447E79",
+      "aTokenName": "Aave Plasma wrsETH",
+      "aTokenSymbol": "aPlawrsETH",
+      "aTokenUnderlyingBalance": "20002903075189406",
+      "borrowCap": 1,
+      "borrowingEnabled": false,
+      "decimals": 18,
+      "id": 9,
+      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "isActive": true,
+      "isFlashloanable": true,
+      "isFrozen": false,
+      "isPaused": false,
+      "liquidationBonus": 10700,
+      "liquidationProtocolFee": 1000,
+      "liquidationThreshold": 10,
+      "ltv": 0,
+      "oracle": "0x3acFddf27b85B5f773B610c6F7e4420aeB1Df8dD",
+      "oracleDecimals": 8,
+      "oracleDescription": "Capped wrsETH / ETH / USD",
+      "oracleLatestAnswer": "217116180132",
+      "reserveFactor": 4500,
+      "supplyCap": 5000,
+      "symbol": "wrsETH",
+      "underlying": "0xe561FE05C39075312Aa9Bc6af79DdaE981461359",
+      "usageAsCollateralEnabled": true,
+      "variableDebtToken": "0xe5A29d07F3D532Cd16bD53376053C2aa5B320cB9",
+      "variableDebtTokenName": "Aave Plasma Variable Debt wrsETH",
+      "variableDebtTokenSymbol": "variableDebtPlawrsETH",
+      "virtualBalance": "20002903075189406"
+    }
+  },
+  "strategies": {
+    "0x02FCC4989B4C9D435b7ceD3fE1Ba4CF77BBb5Dd8": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "3100000000000000000000000000",
+      "optimalUsageRatio": "450000000000000000000000000",
+      "variableRateSlope1": "100000000000000000000000000",
+      "variableRateSlope2": "3000000000000000000000000000"
+    },
+    "0x1B64B9025EEbb9A6239575dF9Ea4b9Ac46D4d193": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "840000000000000000000000000",
+      "optimalUsageRatio": "600000000000000000000000000",
+      "variableRateSlope1": "90000000000000000000000000",
+      "variableRateSlope2": "750000000000000000000000000"
+    },
+    "0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "840000000000000000000000000",
+      "optimalUsageRatio": "600000000000000000000000000",
+      "variableRateSlope1": "90000000000000000000000000",
+      "variableRateSlope2": "750000000000000000000000000"
+    },
+    "0x54Dc267be2839303ff1e323584A16e86CeC4Aa44": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "3100000000000000000000000000",
+      "optimalUsageRatio": "450000000000000000000000000",
+      "variableRateSlope1": "100000000000000000000000000",
+      "variableRateSlope2": "3000000000000000000000000000"
+    },
+    "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "160000000000000000000000000",
+      "optimalUsageRatio": "850000000000000000000000000",
+      "variableRateSlope1": "40000000000000000000000000",
+      "variableRateSlope2": "120000000000000000000000000"
+    },
+    "0x6100E367285b01F48D07953803A2d8dCA5D19873": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "3100000000000000000000000000",
+      "optimalUsageRatio": "450000000000000000000000000",
+      "variableRateSlope1": "100000000000000000000000000",
+      "variableRateSlope2": "3000000000000000000000000000"
+    },
+    "0x93B544c330F60A2aa05ceD87aEEffB8D38FD8c9a": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "3100000000000000000000000000",
+      "optimalUsageRatio": "450000000000000000000000000",
+      "variableRateSlope1": "100000000000000000000000000",
+      "variableRateSlope2": "3000000000000000000000000000"
+    },
+    "0x9895D81bB462A195b4922ED7De0e3ACD007c32CB": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "165000000000000000000000000",
+      "optimalUsageRatio": "920000000000000000000000000",
+      "variableRateSlope1": "25000000000000000000000000",
+      "variableRateSlope2": "140000000000000000000000000"
+    },
+    "0xA3D68b74bF0528fdD07263c60d6488749044914b": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "840000000000000000000000000",
+      "optimalUsageRatio": "600000000000000000000000000",
+      "variableRateSlope1": "90000000000000000000000000",
+      "variableRateSlope2": "750000000000000000000000000"
+    },
+    "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "140000000000000000000000000",
+      "optimalUsageRatio": "920000000000000000000000000",
+      "variableRateSlope1": "40000000000000000000000000",
+      "variableRateSlope2": "100000000000000000000000000"
+    },
+    "0xC4374775489CB9C56003BF2C9b12495fC64F0771": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "3100000000000000000000000000",
+      "optimalUsageRatio": "450000000000000000000000000",
+      "variableRateSlope1": "100000000000000000000000000",
+      "variableRateSlope2": "3000000000000000000000000000"
+    },
+    "0xab509448ad489e2E1341e25CC500f2596464Cc82": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "3100000000000000000000000000",
+      "optimalUsageRatio": "450000000000000000000000000",
+      "variableRateSlope1": "100000000000000000000000000",
+      "variableRateSlope2": "3000000000000000000000000000"
+    },
+    "0xb77E872A68C62CfC0dFb02C067Ecc3DA23B4bbf3": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "12500000000000000000000000",
+      "maxVariableBorrowRate": "212500000000000000000000000",
+      "optimalUsageRatio": "920000000000000000000000000",
+      "variableRateSlope1": "35000000000000000000000000",
+      "variableRateSlope2": "165000000000000000000000000"
+    },
+    "0xe48D935e6C9e735463ccCf29a7F11e32bC09136E": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "405500000000000000000000000",
+      "optimalUsageRatio": "900000000000000000000000000",
+      "variableRateSlope1": "5500000000000000000000000",
+      "variableRateSlope2": "400000000000000000000000000"
+    },
+    "0xe561FE05C39075312Aa9Bc6af79DdaE981461359": {
+      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
+      "baseVariableBorrowRate": "0",
+      "maxVariableBorrowRate": "3100000000000000000000000000",
+      "optimalUsageRatio": "450000000000000000000000000",
+      "variableRateSlope1": "100000000000000000000000000",
+      "variableRateSlope2": "3000000000000000000000000000"
+    }
+  },
   "eModes": {
     "1": {
       "borrowableBitmap": "1",
@@ -37,14 +640,86 @@
       "liquidationThreshold": 5500,
       "ltv": 5000
     },
-    "2": {
+    "13": {
+      "borrowableBitmap": "16387",
+      "collateralBitmap": "8258",
+      "eModeCategory": 13,
+      "label": "PT_USDe_9APR2026__Stablecoins",
+      "liquidationBonus": 10250,
+      "liquidationThreshold": 9300,
+      "ltv": 9100
+    },
+    "14": {
+      "borrowableBitmap": "2",
+      "collateralBitmap": "8258",
+      "eModeCategory": 14,
+      "label": "PT_USDe_9APR2026__USDe",
+      "liquidationBonus": 10150,
+      "liquidationThreshold": 9600,
+      "ltv": 9400
+    },
+    "15": {
+      "borrowableBitmap": "16387",
+      "collateralBitmap": "4228",
+      "eModeCategory": 15,
+      "label": "PT_sUSDe_9APR2026__Stablecoins",
+      "liquidationBonus": 10350,
+      "liquidationThreshold": 9200,
+      "ltv": 9000
+    },
+    "16": {
+      "borrowableBitmap": "2",
+      "collateralBitmap": "4228",
+      "eModeCategory": 16,
+      "label": "PT_sUSDe_9APR2026__USDe",
+      "liquidationBonus": 10150,
+      "liquidationThreshold": 9400,
+      "ltv": 9200
+    },
+    "17": {
       "borrowableBitmap": "1",
+      "collateralBitmap": "16384",
+      "eModeCategory": 17,
+      "label": "GHO__USDT0",
+      "liquidationBonus": 10200,
+      "liquidationThreshold": 9600,
+      "ltv": 9400
+    },
+    "18": {
+      "borrowableBitmap": "16384",
+      "collateralBitmap": "1024",
+      "eModeCategory": 18,
+      "label": "syrupUSDT__GHO",
+      "liquidationBonus": 10400,
+      "liquidationThreshold": 9200,
+      "ltv": 9000
+    },
+    "19": {
+      "borrowableBitmap": "1",
+      "collateralBitmap": "17408",
+      "eModeCategory": 19,
+      "label": "syrupUSDT_GHO__USDT0",
+      "liquidationBonus": 10400,
+      "liquidationThreshold": 9200,
+      "ltv": 9000
+    },
+    "2": {
+      "borrowableBitmap": "16385",
       "collateralBitmap": "6",
       "eModeCategory": 2,
       "label": "sUSDe Stablecoins",
       "liquidationBonus": 10400,
       "liquidationThreshold": 9200,
       "ltv": 9000
+    },
+    "20": {
+      "borrowableBitmap": "1",
+      "collateralBitmap": "8",
+      "eModeCategory": 20,
+      "label": "XAUt__USDT",
+      "liquidationBonus": 10750,
+      "liquidationThreshold": 7500,
+      "ltv": 7000
     },
     "3": {
       "borrowableBitmap": "32",
@@ -61,15 +736,15 @@
       "eModeCategory": 4,
       "label": "weETH Stablecoins",
       "liquidationBonus": 10750,
-      "liquidationThreshold": 7800,
-      "ltv": 7500
+      "liquidationThreshold": 8000,
+      "ltv": 7750
     },
     "5": {
       "borrowableBitmap": "3",
       "collateralBitmap": "64",
       "eModeCategory": 5,
       "label": "PT-USDe Stablecoins Jan 2026",
-      "liquidationBonus": 10340,
+      "liquidationBonus": 10200,
       "liquidationThreshold": 9300,
       "ltv": 9100
     },
@@ -78,27 +753,27 @@
       "collateralBitmap": "64",
       "eModeCategory": 6,
       "label": "PT-USDe USDe Jan 2026",
-      "liquidationBonus": 10240,
-      "liquidationThreshold": 9410,
-      "ltv": 9210
+      "liquidationBonus": 10110,
+      "liquidationThreshold": 9600,
+      "ltv": 9400
     },
     "7": {
       "borrowableBitmap": "3",
       "collateralBitmap": "128",
       "eModeCategory": 7,
       "label": "PT-sUSDe Stablecoins Jan 2026",
-      "liquidationBonus": 10440,
-      "liquidationThreshold": 9180,
-      "ltv": 8980
+      "liquidationBonus": 10300,
+      "liquidationThreshold": 9200,
+      "ltv": 9000
     },
     "8": {
       "borrowableBitmap": "2",
       "collateralBitmap": "128",
       "eModeCategory": 8,
       "label": "PT-sUSDe USDe Jan 2026",
-      "liquidationBonus": 10350,
-      "liquidationThreshold": 9270,
-      "ltv": 9070
+      "liquidationBonus": 10200,
+      "liquidationThreshold": 9400,
+      "ltv": 9200
     },
     "9": {
       "borrowableBitmap": "288",
@@ -115,579 +790,42 @@
     "pool": "0x925a2A7214Ed92428B5b1B090F80b25700095e12",
     "poolAddressesProvider": "0x061D8e131F26512348ee5FA42e2DF1bA9d6505E9",
     "poolConfigurator": "0xc022B6c71c30A8Ad52Dac504eFA132d13D99d2D9",
-    "priceOracleSentinel": "0x0000000000000000000000000000000000000000",
     "protocolDataProvider": "0xf2D6E38B407e31E7E7e4a16E6769728b76c7419F"
   },
   "raw": {
-    "0x0b9a412c94f07223752031f75a20dde542d63d5c": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d612050545f73555344455f31354a414e32303236003c",
-          "newValue": "0x4161766520506c61736d612050545f73555344455f31354a414e32303236003c"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c6150545f73555344455f31354a414e323032360000000000000000002c",
-          "newValue": "0x61506c6150545f73555344455f31354a414e323032360000000000000000002c"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x68db6b51bcb505b28e5b79bc9f8c4cd7eb6337c577e8d95b1b570958b6649f96",
-          "newValue": "0x68db6b51bcb505b28e5b79bc9f8c4cd7eb6337c577e8d95b1b570958b6649f96"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x00000000000000000000000002fcc4989b4c9d435b7ced3fe1ba4cf77bbb5dd8",
-          "newValue": "0x00000000000000000000000002fcc4989b4c9d435b7ced3fe1ba4cf77bbb5dd8"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
-        }
-      }
-    },
-    "0x140bc58975dfba4d30fe65c4f6262a6c314683cf": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d61207773744554480000000000000000000000000024",
-          "newValue": "0x4161766520506c61736d61207773744554480000000000000000000000000024"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c6177737445544800000000000000000000000000000000000000000014",
-          "newValue": "0x61506c6177737445544800000000000000000000000000000000000000000014"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x37f50795690b747a0b99cd7b057d5d4f03e0df8bb48b205e1d1d6396bd7ca733",
-          "newValue": "0x37f50795690b747a0b99cd7b057d5d4f03e0df8bb48b205e1d1d6396bd7ca733"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x000000000000000000000000e48d935e6c9e735463cccf29a7f11e32bc09136e",
-          "newValue": "0x000000000000000000000000e48d935e6c9e735463cccf29a7f11e32bc09136e"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
-        }
-      }
-    },
-    "0x20091c402c2933144bd9a9b1b07dbebf19c6d5a1": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0x20e17284fd7e6b1fdbcf252eeec68f9cbe6d57592561e5d3036b5778c85da935",
-          "newValue": "0x20e17284fd7e6b1fdbcf252eeec68f9cbe6d57592561e5d3036b5778c85da935"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x0000000000000000000000001b64b9025eebb9a6239575df9ea4b9ac46d4d193",
-          "newValue": "0x0000000000000000000000001b64b9025eebb9a6239575df9ea4b9ac46d4d193"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c6520446562742058415574303e",
-          "newValue": "0x4161766520506c61736d61205661726961626c6520446562742058415574303e"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x7661726961626c6544656274506c615841557430000000000000000000000028",
-          "newValue": "0x7661726961626c6544656274506c615841557430000000000000000000000028"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000006",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000006"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        }
-      }
-    },
-    "0x34542b95efdf2dfbd59978c2f620fbd7275e9323": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0x8e60d8ab221f1adfdeeafa9e3dc9c2257440d85fdbd66a32582f6a0b0a9d3f96",
-          "newValue": "0x8e60d8ab221f1adfdeeafa9e3dc9c2257440d85fdbd66a32582f6a0b0a9d3f96"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x000000000000000000000000a3d68b74bf0528fdd07263c60d6488749044914b",
-          "newValue": "0x000000000000000000000000a3d68b74bf0528fdd07263c60d6488749044914b"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c6520446562742077654554483e",
-          "newValue": "0x4161766520506c61736d61205661726961626c6520446562742077654554483e"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x7661726961626c6544656274506c617765455448000000000000000000000028",
-          "newValue": "0x7661726961626c6544656274506c617765455448000000000000000000000028"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        }
-      }
-    },
-    "0x41c7accc0fb97470bfb48014bad52e0d99447e79": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d61207772734554480000000000000000000000000024",
-          "newValue": "0x4161766520506c61736d61207772734554480000000000000000000000000024"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c6177727345544800000000000000000000000000000000000000000014",
-          "newValue": "0x61506c6177727345544800000000000000000000000000000000000000000014"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0xd797184b83db0ad88951f942d635d0909b8f13559e34e6f879f6d91bc5c78f06",
-          "newValue": "0xd797184b83db0ad88951f942d635d0909b8f13559e34e6f879f6d91bc5c78f06"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x000000000000000000000000e561fe05c39075312aa9bc6af79ddae981461359",
-          "newValue": "0x000000000000000000000000e561fe05c39075312aa9bc6af79ddae981461359"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
-        }
-      }
-    },
-    "0x5aa4bc74811d672da5308019da4779f673e60b47": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d61205758504c00000000000000000000000000000020",
-          "newValue": "0x4161766520506c61736d61205758504c00000000000000000000000000000020"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c615758504c000000000000000000000000000000000000000000000010",
-          "newValue": "0x61506c615758504c000000000000000000000000000000000000000000000010"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0xf0d87bed52691ad48de95cc69145d80474b0fb355ccf7d869fc36fc3aea386f9",
-          "newValue": "0xf0d87bed52691ad48de95cc69145d80474b0fb355ccf7d869fc36fc3aea386f9"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000006100e367285b01f48d07953803a2d8dca5d19873",
-          "newValue": "0x0000000000000000000000006100e367285b01f48d07953803a2d8dca5d19873"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
-        }
-      }
-    },
-    "0x5c43d6c075c7cf95fb188fb2977eed3e3f2a92c2": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d61205841557430000000000000000000000000000022",
-          "newValue": "0x4161766520506c61736d61205841557430000000000000000000000000000022"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c6158415574300000000000000000000000000000000000000000000012",
-          "newValue": "0x61506c6158415574300000000000000000000000000000000000000000000012"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000006",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000006"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0xade3e2b400946dc95521aa52bc6e800ac916deab10d0a8f60f3e068f59e6dd74",
-          "newValue": "0xade3e2b400946dc95521aa52bc6e800ac916deab10d0a8f60f3e068f59e6dd74"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000001b64b9025eebb9a6239575df9ea4b9ac46d4d193",
-          "newValue": "0x0000000000000000000000001b64b9025eebb9a6239575df9ea4b9ac46d4d193"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
-        }
-      }
-    },
-    "0x5d72a9d9a9510cd8cbdba12ac62593a58930a948": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d61205553445430000000000000000000000000000022",
-          "newValue": "0x4161766520506c61736d61205553445430000000000000000000000000000022"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c6155534454300000000000000000000000000000000000000000000012",
-          "newValue": "0x61506c6155534454300000000000000000000000000000000000000000000012"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000006",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000006"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0xcaabfe6fcc52e460f21f686c1f22649f200a2bc60ebefdb7d7fbd442c62f4449",
-          "newValue": "0xcaabfe6fcc52e460f21f686c1f22649f200a2bc60ebefdb7d7fbd442c62f4449"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x000000000000000000000000b8ce59fc3717ada4c02eadf9682a9e934f625ebb",
-          "newValue": "0x000000000000000000000000b8ce59fc3717ada4c02eadf9682a9e934f625ebb"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
-        }
-      }
-    },
-    "0x638d7db63cd5c902bdd9a91cf195870551c3c7b3": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0xdd1ba4b32f3e175f906f3188fc56467c6d8022e0450969bd7b40475b517aa3e7",
-          "newValue": "0xdd1ba4b32f3e175f906f3188fc56467c6d8022e0450969bd7b40475b517aa3e7"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x0000000000000000000000009895d81bb462a195b4922ed7de0e3acd007c32cb",
-          "newValue": "0x0000000000000000000000009895d81bb462a195b4922ed7de0e3acd007c32cb"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c6520446562742057455448003c",
-          "newValue": "0x4161766520506c61736d61205661726961626c6520446562742057455448003c"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x7661726961626c6544656274506c615745544800000000000000000000000026",
-          "newValue": "0x7661726961626c6544656274506c615745544800000000000000000000000026"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        }
-      }
-    },
-    "0x7519403e12111ff6b710877fcd821d0c12caf43a": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d61205553446500000000000000000000000000000020",
-          "newValue": "0x4161766520506c61736d61205553446500000000000000000000000000000020"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c6155534465000000000000000000000000000000000000000000000010",
-          "newValue": "0x61506c6155534465000000000000000000000000000000000000000000000010"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0xc71d74b705bbeea7f3ed4ce445a47a55e37e8588267b09ffd1d3b07530c3a53d",
-          "newValue": "0xc71d74b705bbeea7f3ed4ce445a47a55e37e8588267b09ffd1d3b07530c3a53d"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000005d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
-          "newValue": "0x0000000000000000000000005d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
-        }
-      }
-    },
-    "0x7ec35d7008682c33dbc6b214e01d919e8d441e48": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0x19e3ca833f9a72df4ca4ae28a3853d4f948a60232726ec5cdc91ad56adae94e7",
-          "newValue": "0x19e3ca833f9a72df4ca4ae28a3853d4f948a60232726ec5cdc91ad56adae94e7"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x0000000000000000000000006100e367285b01f48d07953803a2d8dca5d19873",
-          "newValue": "0x0000000000000000000000006100e367285b01f48d07953803a2d8dca5d19873"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c652044656274205758504c003c",
-          "newValue": "0x4161766520506c61736d61205661726961626c652044656274205758504c003c"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x7661726961626c6544656274506c615758504c00000000000000000000000026",
-          "newValue": "0x7661726961626c6544656274506c615758504c00000000000000000000000026"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        }
-      }
-    },
     "0x925a2a7214ed92428b5b1b090f80b25700095e12": {
       "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
+      "contract": "lib/aave-v3-origin-private/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
       "balanceDiff": null,
       "nonceDiff": null,
       "stateDiff": {
         "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000009",
-          "newValue": "0x000000000000000000000000000000000000000000000000000000000000000a"
+          "previousValue": "0x000000000000000000000000000000000000000000000000000000000000000a",
+          "newValue": "0x000000000000000000000000000000000000000000000000000000000000000b"
         },
         "0x0000000000000000000000000000000000000000000000000000000000000001": {
           "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
           "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
         },
         "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000a119f84bc1b8083f5061e4cf53705cbf1065ba27",
-          "newValue": "0x0000000000000000000000002f762d4b63bd3c0e4e13d716e8bc8a49f95dcf09"
+          "previousValue": "0x0000000000000000000000002f762d4b63bd3c0e4e13d716e8bc8a49f95dcf09",
+          "newValue": "0x000000000000000000000000cd23ff25e658395e0fe1ce4803059144707a6223"
         },
-        "0xb6395f9c432dd8cece69c29d0bafa901e98160153dacb5e1d5fb45e8d47ba1d8": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000020",
-          "newValue": "0x0000000000000000000000000000010000000000000000000000000000000020"
-        }
-      }
-    },
-    "0xaf1a7a488c8348b41d5860c04162af7d3d38a996": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d61207765455448000000000000000000000000000022",
-          "newValue": "0x4161766520506c61736d61207765455448000000000000000000000000000022"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c6177654554480000000000000000000000000000000000000000000012",
-          "newValue": "0x61506c6177654554480000000000000000000000000000000000000000000012"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0xebfc468a0e5897a5b66edf8befbfacc547aa505d5c80a53d7df2b927b46101a0",
-          "newValue": "0xebfc468a0e5897a5b66edf8befbfacc547aa505d5c80a53d7df2b927b46101a0"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x000000000000000000000000a3d68b74bf0528fdd07263c60d6488749044914b",
-          "newValue": "0x000000000000000000000000a3d68b74bf0528fdd07263c60d6488749044914b"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
-        }
-      }
-    },
-    "0xb2a5ad339d9687b5606b21b37f72f350e5bbc622": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0xc080f7526c4e311d7b6a2f1314828f2883d3fcb70506bfa941c55acdd8e9d669",
-          "newValue": "0xc080f7526c4e311d7b6a2f1314828f2883d3fcb70506bfa941c55acdd8e9d669"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x00000000000000000000000002fcc4989b4c9d435b7ced3fe1ba4cf77bbb5dd8",
-          "newValue": "0x00000000000000000000000002fcc4989b4c9d435b7ced3fe1ba4cf77bbb5dd8"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000059",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000059"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000043",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000043"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        },
-        "0xbbe3212124853f8b0084a66a2d057c2966e251e132af3691db153ab65f0d1a4d": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c6520446562742050545f735553",
-          "newValue": "0x4161766520506c61736d61205661726961626c6520446562742050545f735553"
-        },
-        "0xbbe3212124853f8b0084a66a2d057c2966e251e132af3691db153ab65f0d1a4e": {
-          "previousValue": "0x44455f31354a414e323032360000000000000000000000000000000000000000",
-          "newValue": "0x44455f31354a414e323032360000000000000000000000000000000000000000"
-        },
-        "0xc6bb06cb7f92603de181bf256cd16846b93b752a170ff24824098b31aa008a7e": {
-          "previousValue": "0x7661726961626c6544656274506c6150545f73555344455f31354a414e323032",
-          "newValue": "0x7661726961626c6544656274506c6150545f73555344455f31354a414e323032"
-        },
-        "0xc6bb06cb7f92603de181bf256cd16846b93b752a170ff24824098b31aa008a7f": {
-          "previousValue": "0x3600000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x3600000000000000000000000000000000000000000000000000000000000000"
+        "0xace1738bd21dfb38ab702aadd1277b4df729315c49e6743bfbebb5a89576504a": {
+          "previousValue": "0x100000000000000000000003e8165a0bc0012a05f20001f4a50628d21e781d4c",
+          "newValue": "0x100000000000000000000003e8165a0bc0012a05f20001f4850628d21e781d4c"
         }
       }
     },
     "0xc022b6c71c30a8ad52dac504efa132d13d99d2d9": {
       "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
+      "contract": "lib/aave-v3-origin-private/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
       "balanceDiff": null,
       "nonceDiff": null,
       "stateDiff": {
         "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000006",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000007"
+          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000007",
+          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000008"
         },
         "0x0000000000000000000000000000000000000000000000000000000000000001": {
           "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
@@ -702,356 +840,8 @@
           "newValue": "0x000000000000000000000000925a2a7214ed92428b5b1b090f80b25700095e12"
         },
         "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x00000000000000000000000039ba8c26fc81e6a37a870115940ab32ed25c9ae7",
-          "newValue": "0x0000000000000000000000006fddde45f777a4e461b0721a578b169b44579623"
-        }
-      }
-    },
-    "0xc1a318493ff07a68fe438cee60a7ad0d0dba300e": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d61207355534465000000000000000000000000000022",
-          "newValue": "0x4161766520506c61736d61207355534465000000000000000000000000000022"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c6173555344650000000000000000000000000000000000000000000012",
-          "newValue": "0x61506c6173555344650000000000000000000000000000000000000000000012"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0xe8acb2682896c09491c7085d1e9c9203c7b39854b611ed8915787479c960ccc2",
-          "newValue": "0xe8acb2682896c09491c7085d1e9c9203c7b39854b611ed8915787479c960ccc2"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x000000000000000000000000211cc4dd073734da055fbf44a2b4667d5e5fe5d2",
-          "newValue": "0x000000000000000000000000211cc4dd073734da055fbf44a2b4667d5e5fe5d2"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
-        }
-      }
-    },
-    "0xc7a92af2ca7b75fc608a8f0c08640de5b339bfc0": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0x684a658b647e29215a5de35d8c0d7104b7072ff022b003ebb61c40f7c6de0be3",
-          "newValue": "0x684a658b647e29215a5de35d8c0d7104b7072ff022b003ebb61c40f7c6de0be3"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x000000000000000000000000211cc4dd073734da055fbf44a2b4667d5e5fe5d2",
-          "newValue": "0x000000000000000000000000211cc4dd073734da055fbf44a2b4667d5e5fe5d2"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c6520446562742073555344653e",
-          "newValue": "0x4161766520506c61736d61205661726961626c6520446562742073555344653e"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x7661726961626c6544656274506c617355534465000000000000000000000028",
-          "newValue": "0x7661726961626c6544656274506c617355534465000000000000000000000028"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        }
-      }
-    },
-    "0xcbbc427b5658672768e11bfda00879839db4785f": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0x08f40f03e4f84d9ea708b3e6c86c4dac37ac8f0642415fe58721207e0ba53fff",
-          "newValue": "0x08f40f03e4f84d9ea708b3e6c86c4dac37ac8f0642415fe58721207e0ba53fff"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x000000000000000000000000b8ce59fc3717ada4c02eadf9682a9e934f625ebb",
-          "newValue": "0x000000000000000000000000b8ce59fc3717ada4c02eadf9682a9e934f625ebb"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c6520446562742055534454303e",
-          "newValue": "0x4161766520506c61736d61205661726961626c6520446562742055534454303e"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x7661726961626c6544656274506c615553445430000000000000000000000028",
-          "newValue": "0x7661726961626c6544656274506c615553445430000000000000000000000028"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000006",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000006"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        }
-      }
-    },
-    "0xd4ee376c40edc83832aaafc18fc0272660f5e90b": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d6120737972757055534454000000000000000000002a",
-          "newValue": "0x4161766520506c61736d6120737972757055534454000000000000000000002a"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c617379727570555344540000000000000000000000000000000000001a",
-          "newValue": "0x61506c617379727570555344540000000000000000000000000000000000001a"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000006",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000006"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0xb494a6ff591b4ac7763cf3c2db99ab8ea12e07eddd7fd94cade0ef6d3ac6666a",
-          "newValue": "0xb494a6ff591b4ac7763cf3c2db99ab8ea12e07eddd7fd94cade0ef6d3ac6666a"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x000000000000000000000000c4374775489cb9c56003bf2c9b12495fc64f0771",
-          "newValue": "0x000000000000000000000000c4374775489cb9c56003bf2c9b12495fc64f0771"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
-        }
-      }
-    },
-    "0xd73253b18124837465b0c1fcb1a947d0542a991b": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0x0563afb8464ba1f72c6b6c3924ce8bebc4e2c164cb21dbfe2e308d7d06bcf5b0",
-          "newValue": "0x0563afb8464ba1f72c6b6c3924ce8bebc4e2c164cb21dbfe2e308d7d06bcf5b0"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x00000000000000000000000093b544c330f60a2aa05ced87aeeffb8d38fd8c9a",
-          "newValue": "0x00000000000000000000000093b544c330f60a2aa05ced87aeeffb8d38fd8c9a"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000057",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000057"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000041",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000041"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        },
-        "0xbbe3212124853f8b0084a66a2d057c2966e251e132af3691db153ab65f0d1a4d": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c6520446562742050545f555344",
-          "newValue": "0x4161766520506c61736d61205661726961626c6520446562742050545f555344"
-        },
-        "0xbbe3212124853f8b0084a66a2d057c2966e251e132af3691db153ab65f0d1a4e": {
-          "previousValue": "0x655f31354a414e32303236000000000000000000000000000000000000000000",
-          "newValue": "0x655f31354a414e32303236000000000000000000000000000000000000000000"
-        },
-        "0xc6bb06cb7f92603de181bf256cd16846b93b752a170ff24824098b31aa008a7e": {
-          "previousValue": "0x7661726961626c6544656274506c6150545f555344655f31354a414e32303236",
-          "newValue": "0x7661726961626c6544656274506c6150545f555344655f31354a414e32303236"
-        }
-      }
-    },
-    "0xda5d1a9b7f515457638c01db13a18bd3514fc4a6": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0x345461df59155951903ac62654a6223eca02c3b8ac839749f5187347274ea271",
-          "newValue": "0x345461df59155951903ac62654a6223eca02c3b8ac839749f5187347274ea271"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x000000000000000000000000c4374775489cb9c56003bf2c9b12495fc64f0771",
-          "newValue": "0x000000000000000000000000c4374775489cb9c56003bf2c9b12495fc64f0771"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000047",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000047"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x7661726961626c6544656274506c617379727570555344540000000000000030",
-          "newValue": "0x7661726961626c6544656274506c617379727570555344540000000000000030"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000006",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000006"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        },
-        "0xbbe3212124853f8b0084a66a2d057c2966e251e132af3691db153ab65f0d1a4d": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c65204465627420737972757055",
-          "newValue": "0x4161766520506c61736d61205661726961626c65204465627420737972757055"
-        },
-        "0xbbe3212124853f8b0084a66a2d057c2966e251e132af3691db153ab65f0d1a4e": {
-          "previousValue": "0x5344540000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x5344540000000000000000000000000000000000000000000000000000000000"
-        }
-      }
-    },
-    "0xe476310751953e3ac32bbe4fc6218748fe02c4d2": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0x2f27aa987130d0aef690560e8f895e441cd7058e54c578d202b8bb00a8c8e33e",
-          "newValue": "0x2f27aa987130d0aef690560e8f895e441cd7058e54c578d202b8bb00a8c8e33e"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x000000000000000000000000e48d935e6c9e735463cccf29a7f11e32bc09136e",
-          "newValue": "0x000000000000000000000000e48d935e6c9e735463cccf29a7f11e32bc09136e"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000041",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000041"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x7661726961626c6544656274506c61777374455448000000000000000000002a",
-          "newValue": "0x7661726961626c6544656274506c61777374455448000000000000000000002a"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        },
-        "0xbbe3212124853f8b0084a66a2d057c2966e251e132af3691db153ab65f0d1a4d": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c65204465627420777374455448",
-          "newValue": "0x4161766520506c61736d61205661726961626c65204465627420777374455448"
-        }
-      }
-    },
-    "0xe5a29d07f3d532cd16bd53376053c2aa5b320cb9": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0x003a918aca6b1619157e59699d00cab58ec43e6f8c472bce3f900bb03d3457ad",
-          "newValue": "0x003a918aca6b1619157e59699d00cab58ec43e6f8c472bce3f900bb03d3457ad"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x000000000000000000000000e561fe05c39075312aa9bc6af79ddae981461359",
-          "newValue": "0x000000000000000000000000e561fe05c39075312aa9bc6af79ddae981461359"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000041",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000041"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x7661726961626c6544656274506c61777273455448000000000000000000002a",
-          "newValue": "0x7661726961626c6544656274506c61777273455448000000000000000000002a"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        },
-        "0xbbe3212124853f8b0084a66a2d057c2966e251e132af3691db153ab65f0d1a4d": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c65204465627420777273455448",
-          "newValue": "0x4161766520506c61736d61205661726961626c65204465627420777273455448"
+          "previousValue": "0x0000000000000000000000006fddde45f777a4e461b0721a578b169b44579623",
+          "newValue": "0x000000000000000000000000ff42ce30054dce7dc7c1282a9a497aa58eabce99"
         }
       }
     },
@@ -1061,655 +851,73 @@
       "balanceDiff": null,
       "nonceDiff": null,
       "stateDiff": {
-        "0x9dcb9783ba5cd0b54745f65f4f918525e461e91888c334e5342cb380ac558d53": {
-          "previousValue": "0x00693801e8000000000002000000000000000000000000000000000000000000",
-          "newValue": "0x00693801e8000000000003000000000000000000000000000000000000000000"
+        "0x370c8c7c6215b209793aa720f65163fbeecd5f5114008532ba0649ee23405402": {
+          "previousValue": "0x0069cb97f0000000000002000000000000000000000000000000000000000000",
+          "newValue": "0x0069cb97f0000000000003000000000000000000000000000000000000000000"
         },
-        "0x9dcb9783ba5cd0b54745f65f4f918525e461e91888c334e5342cb380ac558d54": {
-          "previousValue": "0x000000000000000000093a800000000000006966266900000000000000000000",
-          "newValue": "0x000000000000000000093a8000000000000069662669000000000000693801e9"
-        }
-      }
-    },
-    "0xea601a9fecf80bfc529f08a51bd8cb0d72fc862a": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d612050545f555344655f31354a414e3230323600003a",
-          "newValue": "0x4161766520506c61736d612050545f555344655f31354a414e3230323600003a"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c6150545f555344655f31354a414e32303236000000000000000000002a",
-          "newValue": "0x61506c6150545f555344655f31354a414e32303236000000000000000000002a"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x9835ccebfbdfcfbe5a7539b2e0e78f4972456744c66ac5368c07f2bf3da72dd2",
-          "newValue": "0x9835ccebfbdfcfbe5a7539b2e0e78f4972456744c66ac5368c07f2bf3da72dd2"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x00000000000000000000000093b544c330f60a2aa05ced87aeeffb8d38fd8c9a",
-          "newValue": "0x00000000000000000000000093b544c330f60a2aa05ced87aeeffb8d38fd8c9a"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
-        }
-      }
-    },
-    "0xea650893085dad858150915291645f57164a4257": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000035": {
-          "previousValue": "0xf9e1af00440e883a060dd04ccd01bbc338773d2cb21a910e22de720d309e53b8",
-          "newValue": "0xf9e1af00440e883a060dd04ccd01bbc338773d2cb21a910e22de720d309e53b8"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x0000000000000000000000005d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
-          "newValue": "0x0000000000000000000000005d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x4161766520506c61736d61205661726961626c6520446562742055534465003c",
-          "newValue": "0x4161766520506c61736d61205661726961626c6520446562742055534465003c"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003c": {
-          "previousValue": "0x7661726961626c6544656274506c615553446500000000000000000000000026",
-          "newValue": "0x7661726961626c6544656274506c615553446500000000000000000000000026"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000458d281bffce958e34571b33f1f26bd42aa27c44",
-          "newValue": "0x000000000000000000000000179c65343d5d2e21dcb2b4818ab4ad0c93fe879a"
-        }
-      }
-    },
-    "0xf1ab7f60128924d69f6d7de25a20ef70bbd43d07": {
-      "label": null,
-      "contract": "lib/aave-v3-origin/src/contracts/misc/aave-upgradeability/InitializableImmutableAdminUpgradeabilityProxy.sol:InitializableImmutableAdminUpgradeabilityProxy",
-      "balanceDiff": null,
-      "nonceDiff": null,
-      "stateDiff": {
-        "0x0000000000000000000000000000000000000000000000000000000000000000": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000004",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000005"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000001": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000000",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000000"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000037": {
-          "previousValue": "0x4161766520506c61736d61205745544800000000000000000000000000000020",
-          "newValue": "0x4161766520506c61736d61205745544800000000000000000000000000000020"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000038": {
-          "previousValue": "0x61506c6157455448000000000000000000000000000000000000000000000010",
-          "newValue": "0x61506c6157455448000000000000000000000000000000000000000000000010"
-        },
-        "0x0000000000000000000000000000000000000000000000000000000000000039": {
-          "previousValue": "0x0000000000000000000000000000000000000000000000000000000000000012",
-          "newValue": "0x0000000000000000000000000000000000000000000000000000000000000012"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003b": {
-          "previousValue": "0x0ecd98e69bd32db378d802d1deabe7400953a40949cdbac4010b7d602e2c58bf",
-          "newValue": "0x0ecd98e69bd32db378d802d1deabe7400953a40949cdbac4010b7d602e2c58bf"
-        },
-        "0x000000000000000000000000000000000000000000000000000000000000003d": {
-          "previousValue": "0x0000000000000000000000009895d81bb462a195b4922ed7de0e3acd007c32cb",
-          "newValue": "0x0000000000000000000000009895d81bb462a195b4922ed7de0e3acd007c32cb"
-        },
-        "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc": {
-          "previousValue": "0x000000000000000000000000f6dac650da5616bc3206e969d7868e7c25805171",
-          "newValue": "0x0000000000000000000000002ffb265d591809fb1c4baba84996507e3c168406"
+        "0x370c8c7c6215b209793aa720f65163fbeecd5f5114008532ba0649ee23405403": {
+          "previousValue": "0x000000000000000000093a8000000000000069f9bc7100000000000000000000",
+          "newValue": "0x000000000000000000093a8000000000000069f9bc7100000000000069cb97f1"
         }
       }
     }
   },
-  "reserves": {
-    "0x02FCC4989B4C9D435b7ceD3fE1Ba4CF77BBb5Dd8": {
-      "aToken": "0x0b9A412c94f07223752031f75a20DDe542D63d5C",
-      "aTokenName": "Aave Plasma PT_sUSDE_15JAN2026",
-      "aTokenSymbol": "aPlaPT_sUSDE_15JAN2026",
-      "aTokenUnderlyingBalance": "676247503898188577098779513",
-      "borrowCap": 1,
-      "borrowingEnabled": false,
-      "debtCeiling": 0,
-      "decimals": 18,
-      "id": 7,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": false,
-      "isFlashloanable": true,
-      "isFrozen": false,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 10750,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 10,
-      "ltv": 5,
-      "oracle": "0x3eca1c7836eA09DB3dc85be7B5526Ce80E2609a1",
-      "oracleDecimals": 8,
-      "oracleDescription": "PT Capped sUSDe USDT/USD linear discount 15JAN2026",
-      "oracleLatestAnswer": "99268149",
-      "reserveFactor": 4500,
-      "supplyCap": 800000000,
-      "symbol": "PT-sUSDE-15JAN2026",
-      "underlying": "0x02FCC4989B4C9D435b7ceD3fE1Ba4CF77BBb5Dd8",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0xb2A5AD339d9687B5606b21B37F72f350e5BbC622",
-      "variableDebtTokenName": "Aave Plasma Variable Debt PT_sUSDE_15JAN2026",
-      "variableDebtTokenSymbol": "variableDebtPlaPT_sUSDE_15JAN2026",
-      "virtualBalance": "676247503898188577098779513"
+  "logs": [
+    {
+      "topics": [
+        "0x74adf6aaf58c08bc4f993640385e136522375ea3d1589a10d02adbb906c67d1c"
+      ],
+      "data": "0x000000000000000000000000b8ce59fc3717ada4c02eadf9682a9e934f625ebb0000000000000000000000000000000000000000000000000000000000000000",
+      "emitter": "0xc022B6c71c30A8Ad52Dac504eFA132d13D99d2D9"
     },
-    "0x1B64B9025EEbb9A6239575dF9Ea4b9Ac46D4d193": {
-      "aToken": "0x5c43D6C075C7CF95fb188FB2977eeD3E3F2a92c2",
-      "aTokenName": "Aave Plasma XAUt0",
-      "aTokenSymbol": "aPlaXAUt0",
-      "aTokenUnderlyingBalance": "3053404612",
-      "borrowCap": 1,
-      "borrowingEnabled": false,
-      "debtCeiling": 1800000000,
-      "decimals": 6,
-      "id": 3,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": false,
-      "isFlashloanable": true,
-      "isFrozen": false,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 10750,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 7500,
-      "ltv": 7000,
-      "oracle": "0x921371Fa4d4A30cD350D29762ccB8A5861724E29",
-      "oracleDecimals": 8,
-      "oracleDescription": "XAU / USD",
-      "oracleLatestAnswer": "419136000000",
-      "reserveFactor": 2000,
-      "supplyCap": 7000,
-      "symbol": "XAUt0",
-      "underlying": "0x1B64B9025EEbb9A6239575dF9Ea4b9Ac46D4d193",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0x20091c402C2933144Bd9a9B1B07dBEBf19c6d5A1",
-      "variableDebtTokenName": "Aave Plasma Variable Debt XAUt0",
-      "variableDebtTokenSymbol": "variableDebtPlaXAUt0",
-      "virtualBalance": "3053404612"
+    {
+      "topics": [
+        "0xbc7cd75a20ee27fd9adebab32041f755214dbc6bffa90cc0225b39da2e5c2d3b",
+        "0x000000000000000000000000cd23ff25e658395e0fe1ce4803059144707a6223"
+      ],
+      "data": "0x",
+      "emitter": "0x925a2A7214Ed92428B5b1B090F80b25700095e12"
     },
-    "0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2": {
-      "aToken": "0xC1A318493fF07a68fE438Cee60a7AD0d0DBa300E",
-      "aTokenName": "Aave Plasma sUSDe",
-      "aTokenSymbol": "aPlasUSDe",
-      "aTokenUnderlyingBalance": "334690785119532103429975403",
-      "borrowCap": 1,
-      "borrowingEnabled": false,
-      "debtCeiling": 0,
-      "decimals": 18,
-      "id": 2,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": false,
-      "isFlashloanable": true,
-      "isFrozen": false,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 10850,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 10,
-      "ltv": 5,
-      "oracle": "0x40eE40D7332995CACA49Db46B94237Fa64647Bd4",
-      "oracleDecimals": 8,
-      "oracleDescription": "Capped sUSDe / USDe / USD",
-      "oracleLatestAnswer": "121068434",
-      "reserveFactor": 2000,
-      "supplyCap": 1575000000,
-      "symbol": "sUSDe",
-      "underlying": "0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0xc7A92af2ca7b75FC608A8F0C08640dE5b339BfC0",
-      "variableDebtTokenName": "Aave Plasma Variable Debt sUSDe",
-      "variableDebtTokenSymbol": "variableDebtPlasUSDe",
-      "virtualBalance": "334690785119532103429975403"
+    {
+      "topics": [
+        "0x90affc163f1a2dfedcd36aa02ed992eeeba8100a4014f0b4cdc20ea265a66627",
+        "0x0000000000000000000000002f762d4b63bd3c0e4e13d716e8bc8a49f95dcf09",
+        "0x000000000000000000000000cd23ff25e658395e0fe1ce4803059144707a6223"
+      ],
+      "data": "0x",
+      "emitter": "0x061D8e131F26512348ee5FA42e2DF1bA9d6505E9"
     },
-    "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34": {
-      "aToken": "0x7519403E12111ff6b710877Fcd821D0c12CAF43A",
-      "aTokenName": "Aave Plasma USDe",
-      "aTokenSymbol": "aPlaUSDe",
-      "aTokenUnderlyingBalance": "141962356491247406790193533",
-      "borrowCap": 400000000,
-      "borrowingEnabled": true,
-      "debtCeiling": 0,
-      "decimals": 18,
-      "id": 1,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": false,
-      "isFlashloanable": true,
-      "isFrozen": false,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 10850,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 7500,
-      "ltv": 7200,
-      "oracle": "0xdBbB0b5DD13E7AC9C56624834ef193df87b022c3",
-      "oracleDecimals": 8,
-      "oracleDescription": "Capped USDT/USD",
-      "oracleLatestAnswer": "100007000",
-      "reserveFactor": 2500,
-      "supplyCap": 1750000000,
-      "symbol": "USDe",
-      "underlying": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0xEa650893085DAd858150915291645F57164A4257",
-      "variableDebtTokenName": "Aave Plasma Variable Debt USDe",
-      "variableDebtTokenSymbol": "variableDebtPlaUSDe",
-      "virtualBalance": "141962356491247406790193533"
+    {
+      "topics": [
+        "0xbc7cd75a20ee27fd9adebab32041f755214dbc6bffa90cc0225b39da2e5c2d3b",
+        "0x000000000000000000000000ff42ce30054dce7dc7c1282a9a497aa58eabce99"
+      ],
+      "data": "0x",
+      "emitter": "0xc022B6c71c30A8Ad52Dac504eFA132d13D99d2D9"
     },
-    "0x6100E367285b01F48D07953803A2d8dCA5D19873": {
-      "aToken": "0x5aA4bc74811D672DA5308019dA4779f673e60B47",
-      "aTokenName": "Aave Plasma WXPL",
-      "aTokenSymbol": "aPlaWXPL",
-      "aTokenUnderlyingBalance": "18801375604213657079080135",
-      "borrowCap": 1,
-      "borrowingEnabled": false,
-      "debtCeiling": 0,
-      "decimals": 18,
-      "id": 11,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": false,
-      "isFlashloanable": true,
-      "isFrozen": false,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 11000,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 10,
-      "ltv": 5,
-      "oracle": "0xF932477C37715aE6657Ab884414Bd9876FE3f750",
-      "oracleDecimals": 8,
-      "oracleDescription": "XPL / USD",
-      "oracleLatestAnswer": "15956600",
-      "reserveFactor": 1000,
-      "supplyCap": 28000000,
-      "symbol": "WXPL",
-      "underlying": "0x6100E367285b01F48D07953803A2d8dCA5D19873",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0x7ec35d7008682c33dBC6b214E01D919e8d441e48",
-      "variableDebtTokenName": "Aave Plasma Variable Debt WXPL",
-      "variableDebtTokenSymbol": "variableDebtPlaWXPL",
-      "virtualBalance": "18801375604213657079080135"
+    {
+      "topics": [
+        "0x8932892569eba59c8382a089d9b732d1f49272878775235761a2a6b0309cd465",
+        "0x0000000000000000000000006fddde45f777a4e461b0721a578b169b44579623",
+        "0x000000000000000000000000ff42ce30054dce7dc7c1282a9a497aa58eabce99"
+      ],
+      "data": "0x",
+      "emitter": "0x061D8e131F26512348ee5FA42e2DF1bA9d6505E9"
     },
-    "0x93B544c330F60A2aa05ceD87aEEffB8D38FD8c9a": {
-      "aToken": "0xEa601A9FECF80bFC529F08A51bD8Cb0d72fc862A",
-      "aTokenName": "Aave Plasma PT_USDe_15JAN2026",
-      "aTokenSymbol": "aPlaPT_USDe_15JAN2026",
-      "aTokenUnderlyingBalance": "172630636728515170602482423",
-      "borrowCap": 1,
-      "borrowingEnabled": false,
-      "debtCeiling": 0,
-      "decimals": 18,
-      "id": 6,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": false,
-      "isFlashloanable": true,
-      "isFrozen": false,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 10750,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 10,
-      "ltv": 5,
-      "oracle": "0x30cb6ff8649Cc02cEa91971D4730EebeD5A8D2F1",
-      "oracleDecimals": 8,
-      "oracleDescription": "PT Capped USDe USDT/USD linear discount 15JAN2026",
-      "oracleLatestAnswer": "99310197",
-      "reserveFactor": 4500,
-      "supplyCap": 400000000,
-      "symbol": "PT-USDe-15JAN2026",
-      "underlying": "0x93B544c330F60A2aa05ceD87aEEffB8D38FD8c9a",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0xD73253B18124837465b0c1fCB1A947d0542a991B",
-      "variableDebtTokenName": "Aave Plasma Variable Debt PT_USDe_15JAN2026",
-      "variableDebtTokenSymbol": "variableDebtPlaPT_USDe_15JAN2026",
-      "virtualBalance": "172630636728515170602482423"
+    {
+      "topics": [
+        "0x528c26f4cc05f95dc8bad30284946548f08ec44f7dd536473f28b08c65334cdd",
+        "0x000000000000000000000000de44e9a591e864cfa8b9fc762d5a7657771e1737"
+      ],
+      "data": "0x000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000069cb97f1000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000009657865637574652829000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "emitter": "0x47aAdaAE1F05C978E6aBb7568d11B7F6e0FC4d6A"
     },
-    "0x9895D81bB462A195b4922ED7De0e3ACD007c32CB": {
-      "aToken": "0xf1aB7f60128924d69f6d7dE25A20eF70bBd43d07",
-      "aTokenName": "Aave Plasma WETH",
-      "aTokenSymbol": "aPlaWETH",
-      "aTokenUnderlyingBalance": "9619863158685027454620",
-      "borrowCap": 80000,
-      "borrowingEnabled": true,
-      "debtCeiling": 0,
-      "decimals": 18,
-      "id": 5,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": false,
-      "isFlashloanable": true,
-      "isFrozen": false,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 10550,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 8300,
-      "ltv": 8050,
-      "oracle": "0x43A7dd2125266c5c4c26EB86cd61241132426Fe7",
-      "oracleDecimals": 8,
-      "oracleDescription": "ETH / USD",
-      "oracleLatestAnswer": "310226359802",
-      "reserveFactor": 1500,
-      "supplyCap": 160000,
-      "symbol": "WETH",
-      "underlying": "0x9895D81bB462A195b4922ED7De0e3ACD007c32CB",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0x638d7db63cd5c902bDd9A91cf195870551c3c7B3",
-      "variableDebtTokenName": "Aave Plasma Variable Debt WETH",
-      "variableDebtTokenSymbol": "variableDebtPlaWETH",
-      "virtualBalance": "9619863158685027454620"
-    },
-    "0xA3D68b74bF0528fdD07263c60d6488749044914b": {
-      "aToken": "0xAf1a7a488c8348b41d5860C04162af7d3D38A996",
-      "aTokenName": "Aave Plasma weETH",
-      "aTokenSymbol": "aPlaweETH",
-      "aTokenUnderlyingBalance": "81505120527647410718119",
-      "borrowCap": 1,
-      "borrowingEnabled": false,
-      "debtCeiling": 0,
-      "decimals": 18,
-      "id": 4,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": false,
-      "isFlashloanable": true,
-      "isFrozen": false,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 10700,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 10,
-      "ltv": 5,
-      "oracle": "0xA7786e3042435f88869e5a4e384B0AD6B009800b",
-      "oracleDecimals": 8,
-      "oracleDescription": "Capped weETH / eETH(ETH) / USD",
-      "oracleLatestAnswer": "336062015854",
-      "reserveFactor": 2000,
-      "supplyCap": 240000,
-      "symbol": "weETH",
-      "underlying": "0xA3D68b74bF0528fdD07263c60d6488749044914b",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0x34542B95Efdf2dFbD59978C2F620FBd7275E9323",
-      "variableDebtTokenName": "Aave Plasma Variable Debt weETH",
-      "variableDebtTokenSymbol": "variableDebtPlaweETH",
-      "virtualBalance": "81505120527647410718119"
-    },
-    "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb": {
-      "aToken": "0x5D72a9d9A9510Cd8cBdBA12aC62593A58930a948",
-      "aTokenName": "Aave Plasma USDT0",
-      "aTokenSymbol": "aPlaUSDT0",
-      "aTokenUnderlyingBalance": "343522305557269",
-      "borrowCap": 5000000000,
-      "borrowingEnabled": true,
-      "debtCeiling": 0,
-      "decimals": 6,
-      "id": 0,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": true,
-      "isFlashloanable": true,
-      "isFrozen": false,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 10450,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 7800,
-      "ltv": 7500,
-      "oracle": "0xdBbB0b5DD13E7AC9C56624834ef193df87b022c3",
-      "oracleDecimals": 8,
-      "oracleDescription": "Capped USDT/USD",
-      "oracleLatestAnswer": "100007000",
-      "reserveFactor": 500,
-      "supplyCap": 6000000000,
-      "symbol": "USDT0",
-      "underlying": "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0xCBBC427b5658672768E11BFDa00879839DB4785F",
-      "variableDebtTokenName": "Aave Plasma Variable Debt USDT0",
-      "variableDebtTokenSymbol": "variableDebtPlaUSDT0",
-      "virtualBalance": "343522305557269"
-    },
-    "0xC4374775489CB9C56003BF2C9b12495fC64F0771": {
-      "aToken": "0xD4eE376C40EdC83832aAaFc18fC0272660F5e90b",
-      "aTokenName": "Aave Plasma syrupUSDT",
-      "aTokenSymbol": "aPlasyrupUSDT",
-      "aTokenUnderlyingBalance": "400000000000000",
-      "borrowCap": 1,
-      "borrowingEnabled": false,
-      "debtCeiling": 0,
-      "decimals": 6,
-      "id": 10,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": false,
-      "isFlashloanable": true,
-      "isFrozen": false,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 10600,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 10,
-      "ltv": 5,
-      "oracle": "0x0A3F8218a98337Ef37dCAE4F8a8cfaB0711C64cF",
-      "oracleDecimals": 8,
-      "oracleDescription": "Capped syrupUSDT / USDT / USD",
-      "oracleLatestAnswer": "110673874",
-      "reserveFactor": 4500,
-      "supplyCap": 400000000,
-      "symbol": "syrupUSDT",
-      "underlying": "0xC4374775489CB9C56003BF2C9b12495fC64F0771",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0xDA5D1a9b7F515457638c01db13a18Bd3514fC4A6",
-      "variableDebtTokenName": "Aave Plasma Variable Debt syrupUSDT",
-      "variableDebtTokenSymbol": "variableDebtPlasyrupUSDT",
-      "virtualBalance": "400000000000000"
-    },
-    "0xe48D935e6C9e735463ccCf29a7F11e32bC09136E": {
-      "aToken": "0x140Bc58975DFba4D30fE65c4F6262a6c314683cf",
-      "aTokenName": "Aave Plasma wstETH",
-      "aTokenSymbol": "aPlawstETH",
-      "aTokenUnderlyingBalance": "44298032082716718",
-      "borrowCap": 5000,
-      "borrowingEnabled": true,
-      "debtCeiling": 0,
-      "decimals": 18,
-      "id": 8,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": false,
-      "isFlashloanable": true,
-      "isFrozen": true,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 10600,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 8100,
-      "ltv": 0,
-      "oracle": "0xd6ff49B650550ce2452e0fCCa101Ab7CE206d851",
-      "oracleDecimals": 8,
-      "oracleDescription": "Capped wstETH / stETH(ETH) / USD",
-      "oracleLatestAnswer": "378877356347",
-      "reserveFactor": 3500,
-      "supplyCap": 20000,
-      "symbol": "wstETH",
-      "underlying": "0xe48D935e6C9e735463ccCf29a7F11e32bC09136E",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0xE476310751953E3aC32bbe4fc6218748fe02c4d2",
-      "variableDebtTokenName": "Aave Plasma Variable Debt wstETH",
-      "variableDebtTokenSymbol": "variableDebtPlawstETH",
-      "virtualBalance": "44298032082716718"
-    },
-    "0xe561FE05C39075312Aa9Bc6af79DdaE981461359": {
-      "aToken": "0x41c7aCCC0fB97470bFB48014bad52E0d99447E79",
-      "aTokenName": "Aave Plasma wrsETH",
-      "aTokenSymbol": "aPlawrsETH",
-      "aTokenUnderlyingBalance": "8443512342645969450659",
-      "borrowCap": 1,
-      "borrowingEnabled": false,
-      "debtCeiling": 0,
-      "decimals": 18,
-      "id": 9,
-      "interestRateStrategy": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "isActive": true,
-      "isBorrowableInIsolation": false,
-      "isFlashloanable": true,
-      "isFrozen": false,
-      "isPaused": false,
-      "isSiloed": false,
-      "liquidationBonus": 10700,
-      "liquidationProtocolFee": 1000,
-      "liquidationThreshold": 10,
-      "ltv": 5,
-      "oracle": "0x3acFddf27b85B5f773B610c6F7e4420aeB1Df8dD",
-      "oracleDecimals": 8,
-      "oracleDescription": "Capped wrsETH / ETH / USD",
-      "oracleLatestAnswer": "328891480542",
-      "reserveFactor": 4500,
-      "supplyCap": 20000,
-      "symbol": "wrsETH",
-      "underlying": "0xe561FE05C39075312Aa9Bc6af79DdaE981461359",
-      "usageAsCollateralEnabled": true,
-      "variableDebtToken": "0xe5A29d07F3D532Cd16bD53376053C2aa5B320cB9",
-      "variableDebtTokenName": "Aave Plasma Variable Debt wrsETH",
-      "variableDebtTokenSymbol": "variableDebtPlawrsETH",
-      "virtualBalance": "8443512342645969450659"
+    {
+      "topics": [
+        "0xda6084bb0aa902a7f6da10ba185d4aa129414651c90772417eff02a52112af2a"
+      ],
+      "data": "0x0000000000000000000000000000000000000000000000000000000000000016",
+      "emitter": "0xe76EB348E65eF163d85ce282125FF5a7F5712A1d"
     }
-  },
-  "strategies": {
-    "0x02FCC4989B4C9D435b7ceD3fE1Ba4CF77BBb5Dd8": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "3100000000000000000000000000",
-      "optimalUsageRatio": "450000000000000000000000000",
-      "variableRateSlope1": "100000000000000000000000000",
-      "variableRateSlope2": "3000000000000000000000000000"
-    },
-    "0x1B64B9025EEbb9A6239575dF9Ea4b9Ac46D4d193": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "840000000000000000000000000",
-      "optimalUsageRatio": "600000000000000000000000000",
-      "variableRateSlope1": "90000000000000000000000000",
-      "variableRateSlope2": "750000000000000000000000000"
-    },
-    "0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "840000000000000000000000000",
-      "optimalUsageRatio": "600000000000000000000000000",
-      "variableRateSlope1": "90000000000000000000000000",
-      "variableRateSlope2": "750000000000000000000000000"
-    },
-    "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "177500000000000000000000000",
-      "optimalUsageRatio": "850000000000000000000000000",
-      "variableRateSlope1": "57500000000000000000000000",
-      "variableRateSlope2": "120000000000000000000000000"
-    },
-    "0x6100E367285b01F48D07953803A2d8dCA5D19873": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "3100000000000000000000000000",
-      "optimalUsageRatio": "450000000000000000000000000",
-      "variableRateSlope1": "100000000000000000000000000",
-      "variableRateSlope2": "3000000000000000000000000000"
-    },
-    "0x93B544c330F60A2aa05ceD87aEEffB8D38FD8c9a": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "3100000000000000000000000000",
-      "optimalUsageRatio": "450000000000000000000000000",
-      "variableRateSlope1": "100000000000000000000000000",
-      "variableRateSlope2": "3000000000000000000000000000"
-    },
-    "0x9895D81bB462A195b4922ED7De0e3ACD007c32CB": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "105000000000000000000000000",
-      "optimalUsageRatio": "920000000000000000000000000",
-      "variableRateSlope1": "25000000000000000000000000",
-      "variableRateSlope2": "80000000000000000000000000"
-    },
-    "0xA3D68b74bF0528fdD07263c60d6488749044914b": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "840000000000000000000000000",
-      "optimalUsageRatio": "600000000000000000000000000",
-      "variableRateSlope1": "90000000000000000000000000",
-      "variableRateSlope2": "750000000000000000000000000"
-    },
-    "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "155000000000000000000000000",
-      "optimalUsageRatio": "920000000000000000000000000",
-      "variableRateSlope1": "55000000000000000000000000",
-      "variableRateSlope2": "100000000000000000000000000"
-    },
-    "0xC4374775489CB9C56003BF2C9b12495fC64F0771": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "3100000000000000000000000000",
-      "optimalUsageRatio": "450000000000000000000000000",
-      "variableRateSlope1": "100000000000000000000000000",
-      "variableRateSlope2": "3000000000000000000000000000"
-    },
-    "0xe48D935e6C9e735463ccCf29a7F11e32bC09136E": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "405500000000000000000000000",
-      "optimalUsageRatio": "900000000000000000000000000",
-      "variableRateSlope1": "5500000000000000000000000",
-      "variableRateSlope2": "400000000000000000000000000"
-    },
-    "0xe561FE05C39075312Aa9Bc6af79DdaE981461359": {
-      "address": "0x2B16E93bdB1897f517881B3c388bABD0C62C6cdC",
-      "baseVariableBorrowRate": "0",
-      "maxVariableBorrowRate": "3100000000000000000000000000",
-      "optimalUsageRatio": "450000000000000000000000000",
-      "variableRateSlope1": "100000000000000000000000000",
-      "variableRateSlope2": "3000000000000000000000000000"
-    }
-  }
+  ]
 }
